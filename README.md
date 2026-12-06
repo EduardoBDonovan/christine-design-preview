@@ -3,7 +3,8 @@
 Static GitHub Pages concepts for Joejo + Nebria and CKlein Properties. No build step, package installation, database or production-site integration.
 
 - `joejo-light/` and `joejo-dark/`: Daylight and Evening storefronts, each with candle and Home + Body catalogs, 15 scent pages, Luxe Cases, sample sets and a product configurator.
-- `sold/`: concise photo-led portfolio with property enlargement and filters.
+- `sold/`: filtered portfolio with a link to the Arnaz listing and two illustrative closings.
+- `sold/143-n-arnaz-dr-105/`: an individual sold listing preview with the closing price, date, buyer representation and photos from Christine’s flyer.
 - `renovations/`: three staggered Before/After projects (kitchen, bathroom and living room) with project links and an enlarged comparison dialog. Older `?view=` links still open this simplified page.
 
 ## Original-scope alternatives
@@ -24,7 +25,7 @@ The bag uses session storage across preview pages and themes, with memory-only f
 
 Product names, signature notes, prices and case options reflect the public Joejo + Nebria catalog reviewed November 12, 2026. They are a static design snapshot, not live stock or a store checkout. Scent-family groupings are editorial navigation choices for this preview.
 
-Catalog product, case and sample photos are from the existing Joejo + Nebria site, bundled locally as WebP. Case cutouts are AI-assisted background-removal edits for this design preview. Homepage hero settings/products and fictional real-estate images were generated for these concepts. Bathroom and living-room before/after pairs are new AI-generated illustrative assets; each is displayed as two CSS-clipped halves without altering the source image. Property/project content is illustrative and is labeled in the UI. Actual closing and renovation photographs would replace it in a finished site.
+Catalog product, case and sample photos are from the existing Joejo + Nebria site, bundled locally as WebP. Case cutouts are AI-assisted background-removal edits for this design preview. Homepage hero settings/products and fictional real-estate images were generated for these concepts. Bathroom and living-room before/after pairs are new AI-generated illustrative assets; each is displayed as two CSS-clipped halves without altering the source image. Property/project content is illustrative and is labeled in the UI. Arnaz uses the exterior and four interior photos from the listing flyer. The preview carries the flyer’s staging disclosure.
 
 Public source references: [Candles](https://joejonebria.com/candles/), [Home + Body](https://joejonebria.com/home-body-fragrance-spray/), [Luxe Cases](https://joejonebria.com/luxe-cases/), [Samples](https://joejonebria.com/fragrance-samples/).
 
