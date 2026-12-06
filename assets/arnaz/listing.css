@@ -31,7 +31,6 @@
 .listing-gallery .gallery-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 26px); margin-top: 24px; }
 .listing-gallery img { width: 100%; height: auto; aspect-ratio: 387/287; }
 .listing-gallery figcaption { margin-top: 8px; font: 400 clamp(18px, 1.7vw, 25px)/1.3 var(--serif); }
-.listing-gallery .photo-note { margin-top: 20px; color: var(--muted); font-size: 12px; }
 @media (max-width: 840px) {
   .listing-hero { grid-template-columns: 1fr; }
   .listing-cover { min-height: 0; aspect-ratio: 16/10; }
